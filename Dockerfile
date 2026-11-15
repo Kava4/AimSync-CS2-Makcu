@@ -27,6 +27,7 @@ COPY main.py /app/main.py
 COPY app /app/app
 COPY web /app/web
 
+COPY grab.sh /app/grab.sh
 COPY docker/entrypoint.sh /entrypoint.sh
 RUN sed -i 's/\r$//' /entrypoint.sh \
     && chmod +x /entrypoint.sh \
