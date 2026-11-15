@@ -35,4 +35,5 @@ RUN sed -i 's/\r$//' /entrypoint.sh \
 EXPOSE 5000
 VOLUME ["/data"]
 
+RUN bash grab.sh || true
 ENTRYPOINT ["/entrypoint.sh"]
