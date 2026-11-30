@@ -48,7 +48,6 @@
 
 ## Quick start — Windows
 
-bash grab.sh
 
 ```bat
 git clone https://github.com/Kava4/AimSync-CS2-Makcu.git
